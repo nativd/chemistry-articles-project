@@ -1,0 +1,16 @@
+{
+    "questions": [
+        "Does the paper perform photocatalytic CO2 reduction experiments?",
+        "Does the paper report synthesis protocols for halide perovskites?",
+        "Does the paper include photocatalytic performance metrics?",
+        "Does the paper describe pollutant degradation experiments?",
+        "Is the material a halide perovskite composition?",
+        "Does the paper talk about scaffolds with biological gel?"
+    ],
+    "questions_test": [
+        "Does the paper perform photocatalytic CO2 reduction experiments?",
+        "Does the paper report synthesis protocols for CSPbBr3?",
+        "Does the artical show any information about biological scaffolds made of PTI/AP and PRP cell gell",
+        "Does the paper talk about unicorns?"
+    ]
+}
